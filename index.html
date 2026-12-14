@@ -86,10 +86,12 @@
     Explore My Work
   </a>
 
-  <button type="button" class="btn-copy-email" id="copyEmailBtn" onclick="copyEmail()">
-    <span class="copy-icon" id="copyIcon">📋</span>
-    <span class="email-text" id="emailText">bareera.sharjeel3@gmail.com</span>
-  </button>
+  <button type="button" class="btn-copy-email" data-email="bareera.sharjeel3@gmail.com">
+  <span class="copy-icon">📋</span>
+  <span class="email-text">bareera.sharjeel3@gmail.com</span>
+</button>
+
+
 </div>
 
       </div>
@@ -883,5 +885,51 @@
   </div>
 
   <script src="script.js"></script>
+  <script>
+  document.querySelectorAll(".btn-copy-email").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const email = btn.getAttribute("data-email") || "bareera.sharjeel3@gmail.com";
+      const icon = btn.querySelector(".copy-icon");
+      const text = btn.querySelector(".email-text");
+
+      // Reliable copy using temporary textarea
+      const tempInput = document.createElement("textarea");
+      tempInput.value = email;
+      tempInput.setAttribute("readonly", "");
+      tempInput.style.position = "fixed";
+      tempInput.style.left = "-9999px";
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(tempInput);
+
+      // Also trigger modern Clipboard API if available
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).catch(() => {});
+        copied = true;
+      }
+
+      if (copied) {
+        btn.classList.add("copied");
+        if (icon) icon.textContent = "✅";
+        if (text) text.textContent = "Copied to clipboard!";
+
+        setTimeout(() => {
+          btn.classList.remove("copied");
+          if (icon) icon.textContent = "📋";
+          if (text) text.textContent = email;
+        }, 2000);
+      }
+    });
+  });
+</script>
+
 </body>
 </html>

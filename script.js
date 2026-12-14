@@ -59,17 +59,45 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(() => showToast('👋 Welcome to Bareera’s Portfolio!'), 600);
 
   // --- 4. Click-to-Copy Email Button ---
-  const copyEmailBtn = document.getElementById('copyEmailBtn');
-  if (copyEmailBtn) {
-    copyEmailBtn.addEventListener('click', () => {
-      const email = copyEmailBtn.getAttribute('data-email');
-      if (email && navigator.clipboard) {
-        navigator.clipboard.writeText(email).then(() => {
-          showToast(`✅ Copied ${email} to clipboard!`);
-        });
-      }
-    });
+  function copyEmail() {
+  const email = "bareera.sharjeel3@gmail.com";
+  const btn = document.getElementById("copyEmailBtn");
+  const icon = document.getElementById("copyIcon");
+  const text = document.getElementById("emailText");
+
+  function showCopiedFeedback() {
+    if (btn) btn.classList.add("copied");
+    if (icon) icon.textContent = "✅";
+    if (text) text.textContent = "Copied to clipboard!";
+
+    setTimeout(() => {
+      if (btn) btn.classList.remove("copied");
+      if (icon) icon.textContent = "📋";
+      if (text) text.textContent = email;
+    }, 2000);
   }
+
+  // Fallback method for file:// and older browsers
+  function fallbackCopy() {
+    const tempInput = document.createElement("textarea");
+    tempInput.value = email;
+    tempInput.style.position = "fixed";
+    tempInput.style.opacity = "0";
+    document.body.appendChild(tempInput);
+    tempInput.select();
+    tempInput.setSelectionRange(0, 99999);
+    document.execCommand("copy");
+    document.body.removeChild(tempInput);
+    showCopiedFeedback();
+  }
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(email).then(showCopiedFeedback).catch(fallbackCopy);
+  } else {
+    fallbackCopy();
+  }
+}
+
 
   // --- 5. Typewriter Effect in Hero ---
   const highlightEl = document.querySelector('.hero-content .highlight');

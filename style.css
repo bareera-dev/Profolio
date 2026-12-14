@@ -3497,3 +3497,10 @@ padding: 24px;
     display: none;
   }
 }
+
+.hero-buttons,
+.btn-copy-email {
+  position: relative;
+  z-index: 20;
+  cursor: pointer;
+}
