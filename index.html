@@ -17,18 +17,19 @@
   <!-- Header Navigation -->
   <header class="navbar">
     <div class="logo-container">
-      <img src="myphoto.jpg" alt="Bareera Profile" class="profile-pic">
+      <img src="mylogo.png" alt="Bareera Profile" class="profile-pic">
       <span class="brand-name">&lt; <strong>Bareera</strong> /&gt;</span>
     </div>
 
     <nav id="navMenu">
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
+        
       </ul>
     </nav>
 
@@ -43,50 +44,76 @@
   </header>
 
   <!-- Hero Section -->
-  <section id="about" class="hero-section">
-    <div class="hero-glow"></div>
-    <div class="hero-content">
-      <span class="status-badge">✨ Available for Frontend Projects</span>
-      <h1>Hi, I'm <span class="name-gradient">Bareera</span><br>I'm a <span class="highlight">Frontend Developer</span></h1>
-      <p class="hero-subtitle">I build clean, pixel-perfect, and responsive web interfaces using semantic HTML, modern CSS, and interactive JavaScript.</p>
-      
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <button type="button" class="btn btn-outline" id="copyEmailBtn" data-email="bareera.sharjeel3@gmail.com">
-          📋 bareera.sharjeel3@gmail.com
-        </button>
-      </div>
 
-      <br>
-
-      <!-- Social Links -->
-      <div class="hero-socials">
-        <a href="https://github.com/bareera-dev" target="_blank" rel="noopener" class="hero-socialss">GitHub</a>
-      <span>•</span>
-      <a href="https://linkedin.com" target="_blank" rel="noopener" class="hero-socialss">LinkedIn</a>
-      <span>•</span>
-      <a href="mailto:bareera.sharjeel3@gmail.com" target="_blank" rel="noopener" class="hero-socialss">Email</a>
-      </div>
-
-      <!-- Quick Highlights -->
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-number">4+</span>
-          <span class="stat-label">Projects Built</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number">100%</span>
-          <span class="stat-label">Responsive UI</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number">3+ Yrs</span>
-          <span class="stat-label">Coding Journey</span>
+      <section class="hero-about">
+  <div class="hero-about-container">
+    
+    <!-- Left Column: Portrait Frame & Status Badge -->
+    <div class="portrait-column">
+      <div class="portrait-frame">
+        <div class="portrait-glow"></div>
+        <img src="myphoto.jpg" alt="Bareera — MERN Stack & Agentic AI Developer">
+        
+        <!-- Floating Status Pill -->
+        <div class="status-badge">
+          <span class="pulse-dot"></span>
+          <span>Available for Projects</span>
         </div>
       </div>
     </div>
-  </section>
+
+    <!-- Right Column: Headline, Bio & Actions -->
+    <div class="content-column">
+      <div class="role-pills">
+        <span>MERN Stack Developer</span>
+        <span class="divider">•</span>
+        <span>Agentic AI Developer</span>
+      </div>
+
+      <h1>
+        From concept to code 
+        <span class="gradient-text">I craft powerful web experiences.</span>
+      </h1>
+
+      <p class="hero-bio">
+        I build <strong>responsive websites</strong>, <strong>MERN stack web applications</strong>, and <strong>AI solutions</strong> with clean interfaces and reliable code—ensuring your idea performs seamlessly on every device.
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="hero-buttons">
+        <div class="hero-buttons">
+  <a href="#projects" class="btn-gradient">
+    Explore My Work
+  </a>
+
+  <button type="button" class="btn-copy-email" id="copyEmailBtn" onclick="copyEmail()">
+    <span class="copy-icon" id="copyIcon">📋</span>
+    <span class="email-text" id="emailText">bareera.sharjeel3@gmail.com</span>
+  </button>
+</div>
+
+      </div>
+
+      <!-- Compact Core Stack Strip -->
+      <div class="stack-strip">
+        <div class="stack-item">
+          <span class="stack-label">Focus</span>
+          <span class="stack-value">Front-end &amp; AI Agents</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-label">Architecture</span>
+          <span class="stack-value">Responsive &amp; Scalable</span>
+        </div>
+        <div class="stack-item">
+          <span class="stack-label">Location</span>
+          <span class="stack-value">Karachi, PK</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
   <!-- Services Section -->
   <section id="services" class="services-section">
@@ -263,10 +290,330 @@
     </div>
   </section>
 
+  <!-- About Section -->
+
+  <section id="about" class="about-bento">
+  <div class="about-bento-container">
+    
+    <!-- Top Row: Story on Left + Framed Portrait on Right -->
+    <div class="about-top-grid">
+      <div class="about-story-card">
+        <span class="about-eyebrow">ABOUT ME</span>
+        <h2>
+          Working with me means <span class="accent-highlight">clear communication.</span>
+        </h2>
+
+        <p>
+          I’m <strong>Bareera</strong>, a front-end web developer who builds clean, responsive websites. I turn your ideas and designs into interfaces that look great, work smoothly on every device, and are easy for your users to navigate.
+        </p>
+
+        <p>
+          I focus on writing well-structured code and sharing regular progress as your site takes shape, so you always know what is being built and how every detail comes together.
+        </p>
+      </div>
+
+      <!-- Right: Layered Portrait Card -->
+      <div class="about-portrait-wrap">
+        <div class="portrait-backdrop"></div>
+        <div class="portrait-card">
+          <img src="myphoto.jpg" alt="Bareera — Front-End Web Developer">
+          <div class="portrait-caption">
+            <span class="caption-dot"></span>
+            <span>Front-End Developer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Row: 3-Column Front-End Bento Grid -->
+    <div class="bento-stack-grid">
+      <div class="bento-box">
+        <div class="bento-header">
+          <h3>Core Stack</h3>
+        </div>
+        <p>HTML5, CSS3, Vanilla JavaScript, Semantic Markup</p>
+      </div>
+
+      <div class="bento-box">
+        <div class="bento-header">
+          <h3>Layout &amp; UI</h3>
+        </div>
+        <p>CSS Grid, Flexbox, Responsive Design, Interactive DOM</p>
+      </div>
+
+      <div class="bento-box">
+        <div class="bento-header">
+          <h3>Tools &amp; Workflow</h3>
+        </div>
+        <p>GitHub, Vercel, GitHub Pages &amp; VS Code</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- Projects Section -->
+  <section id="projects" class="services-section">
+    <div class="section-header">
+    <span class="section-tag">03. Projects</span>
+    <h2 class="section-title">
+        Featured <span class="highlight">Projects</span>
+    </h2>
+    <p class="section-subtitle">Milestones from my coding journey. Each project highlights a real problem solved with code.</p>
+    </div>
+
+
+    <div class="filter-bar">
+      <button type="button" class="filter-btn active" data-filter="all">All</button>
+      <button type="button" class="filter-btn" data-filter="flexbox">Flexbox</button>
+      <button type="button" class="filter-btn" data-filter="grid">CSS Grid</button>
+      <button type="button" class="filter-btn" data-filter="html">HTML5</button>
+      <button type="button" class="filter-btn" data-filter="javascript">JavaScript</button>
+    </div>
+
+    <div class="projects-container">
+  <!-- Project Card 1: CardFlow -->
+  <div class="project-card" data-category="grid html javascript">
+  <div class="browser-preview">
+    <div class="browser-header">
+    </div>
+    <img src="cardflow.png" alt="CardFlow Responsive Card Layout preview" loading="lazy">
+  </div>
+
+  <div>
+    <div class="project-tags">
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>JavaScript</span>
+    </div>
+    <h3>CardFlow</h3>
+    <p>A modular, zero-dependency UI card library featuring dynamic category filtering, dark mode toggling, editorial split cards, and responsive pricing tiers.</p>
+  </div>
+  <div class="project-footer">
+      <div class="project-links">
+        <a href="https://bareera-dev.github.io/Card-Flow/" target="_blank" rel="noopener" class="btn-demo">
+          Live Demo <span>&#8599;</span>
+        </a>
+        <a href="https://github.com/bareera-dev/Card-Flow" target="_blank" rel="noopener" class="btn-github">
+          GitHub <span>&#8599;</span>
+        </a>
+      </div>
+
+    
+    </div>
+  </div>
+
+
+  <!-- Project Card 2: DRIP. -->
+  <div class="project-card" data-category="grid html javascript">
+    <div class="browser-preview">
+      <div class="browser-header">
+      </div>
+      <img src="drip.png" alt="DRIP Streetwear Storefront preview" loading="lazy">
+    </div>
+
+    <div>
+      <div class="project-tags">
+        <span>HTML5</span>
+        <span>CSS Grid</span>
+        <span>Responsive</span>
+      </div>
+      <h3>DRIP.</h3>
+      <p>A modern streetwear e-commerce storefront showcasing seasonal collections, category filters, featured drops, and interactive shopping bag previews.</p>
+    </div>
+    <div class="project-footer">
+      <div class="project-links">
+        <a href="https://bareera-dev.github.io/DRIP/" target="_blank" rel="noopener" class="btn-demo">
+          Live Demo <span>&#8599;</span>
+        </a>
+        <a href="https://github.com/bareera-dev/DRIP" target="_blank" rel="noopener" class="btn-github">
+          GitHub <span>&#8599;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Card 3: TallyPro -->
+  <div class="project-card" data-category="flexbox html javascript">
+    <div class="browser-preview">
+      <div class="browser-header">
+      </div>
+      <img src="counter.png" alt="TallyPro Modern Counter App preview" loading="lazy">
+    </div>
+
+    <div>
+      <div class="project-tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+      </div>
+      <h3>TallyPro</h3>
+      <p>A clean, lightweight interactive counter built with vanilla JavaScript, semantic HTML5, and Flexbox featuring instant increment, decrement, and reset controls.</p>
+    </div>
+    <div class="project-footer">
+      <div class="project-links">
+        <a href="https://bareera-dev.github.io/Counter-app/" target="_blank" rel="noopener" class="btn-demo">
+          Live Demo <span>&#8599;</span>
+        </a>
+        <a href="https://github.com/bareera-dev/Counter-app" target="_blank" rel="noopener" class="btn-github">
+          GitHub <span>&#8599;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Card 4: Roast & Craft -->
+  <div class="project-card" data-category="flexbox html javascript">
+    <div class="browser-preview">
+      <div class="browser-header">
+      </div>
+      <img src="roast&craft.png" alt="Roast & Craft Cafe Website preview" loading="lazy">
+    </div>
+
+    <div>
+      <div class="project-tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>Responsive</span>
+      </div>
+      <h3>Roast &amp; Craft</h3>
+      <p>A responsive specialty coffee and bakery storefront featuring real-time menu filtering, a slide-out order bag with quantity steppers, and live total calculations.</p>
+    </div>
+    <div class="project-footer">
+      <div class="project-links">
+        <a href="https://bareera-dev.github.io/Roast-Craft/" target="_blank" rel="noopener" class="btn-demo">
+          Live Demo <span>&#8599;</span>
+        </a>
+        <a href="https://github.com/bareera-dev/Roast-Craft" target="_blank" rel="noopener" class="btn-github">
+          GitHub <span>&#8599;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Card 5: Volt & Sound -->
+  <div class="project-card" data-category="flexbox html javascript">
+    <div class="browser-preview">
+      <div class="browser-header">
+      </div>
+      <img src="volt&sounds.png" alt="Volt & Sound Tech Store preview" loading="lazy">
+    </div>
+
+    <div>
+      <div class="project-tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+      </div>
+      <h3>Volt &amp; Sound</h3>
+      <p>A modern dark-themed audio and desk hardware store built with vanilla JavaScript, dynamic category filtering, and an interactive slide-out shopping cart.</p>
+    </div>
+    <div class="project-footer">
+      <div class="project-links">
+        <a href="https://bareera-dev.github.io/Volt-Sound/" target="_blank" rel="noopener" class="btn-demo">
+          Live Demo <span>&#8599;</span>
+        </a>
+        <a href="https://github.com/bareera-dev/Volt-Sound" target="_blank" rel="noopener" class="btn-github">
+          GitHub <span>&#8599;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Card 6: Kinetic Labs -->
+  <div class="project-card" data-category="grid html javascript">
+    <div class="browser-preview">
+      <div class="browser-header">
+      </div>
+      <img src="kineticlabs.png" alt="Kinetic Labs Athletic Club preview" loading="lazy">
+    </div>
+
+    <div>
+      <div class="project-tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+      </div>
+      <h3>Kinetic Labs</h3>
+      <p>An athletic conditioning and performance club website featuring live studio telemetry, multi-day class and discipline filtering, and a slide-out pass booking wallet.</p>
+    </div>
+    <div class="project-footer">
+      <div class="project-links">
+        <a href="https://bareera-dev.github.io/Kinetic-Labs/" target="_blank" rel="noopener" class="btn-demo">
+          Live Demo <span>&#8599;</span>
+        </a>
+        <a href="https://github.com/bareera-dev/Kinetic-Labs" target="_blank" rel="noopener" class="btn-github">
+          GitHub <span>&#8599;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</div>
+
+<br>
+<br>
+
+
+  <div class="process-container">
+    
+    <!-- Centered Header -->
+    <div class="process-header">
+      <span class="process-eyebrow">MY WORKFLOW</span>
+      <h2>How I handle a <span class="process-gradient">project.</span></h2>
+      <p>I start by understanding what the project needs, then plan, build and test it.</p>
+    </div>
+
+    <!-- 4-Column Connected Process Cards -->
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="step-top">
+          <span class="step-pill">STEP 01</span>
+          <span class="step-line"></span>
+        </div>
+        <h3>Understand the goal</h3>
+        <p>Who it is for, what it should do and what problem it solves.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="step-top">
+          <span class="step-pill">STEP 02</span>
+          <span class="step-line"></span>
+        </div>
+        <h3>Plan the layout and flow</h3>
+        <p>Decide how pages and features connect so the main actions are easy to find on every screen.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="step-top">
+          <span class="step-pill">STEP 03</span>
+          <span class="step-line"></span>
+        </div>
+        <h3>Build and test</h3>
+        <p>Build the agreed features and test them on different screen sizes.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="step-top">
+          <span class="step-pill">STEP 04</span>
+        </div>
+        <h3>Review and refine</h3>
+        <p>Go through feedback, fix issues and polish the result.</p>
+      </div>
+    </div>
+
+  </div>
+
+
+  </section>
+
   <!-- Skills Section -->
   <section id="skills" class="services-section">
     <div class="section-header">
-    <span class="section-tag">02. Skills</span>
+    <span class="section-tag">04. Skills</span>
     <h2 class="section-title">Technical <span class="highlight">Toolkit</span></h2>
     <p class="section-subtitle">Core frontend technologies I use to build fast, responsive, and interactive interfaces.</p>
     </div>
@@ -298,7 +645,7 @@
   <!-- Experience Section -->
   <section id="experience" class="services-section">
     <div class="section-header">
-    <span class="section-tag">03. Experience</span>
+    <span class="section-tag">05. Experience</span>
     <h2 class="section-title">Coding <span class="highlight">Journey</span></h2>
     <p class="section-subtitle">Where my coding journey started and grew—from structuring pages with HTML and Semantic UI to styling with CSS and adding logic with JavaScript.</p>
     </div>
@@ -334,226 +681,12 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="services-section">
-    <div class="section-header">
-    <span class="section-tag">04. Projects</span>
-    <h2 class="section-title">
-        Featured <span class="highlight">Projects</span>
-    </h2>
-    <p class="section-subtitle">Milestones from my coding journey. Each project highlights a real problem solved with code.</p>
-    </div>
-
-
-    <div class="filter-bar">
-      <button type="button" class="filter-btn active" data-filter="all">All</button>
-      <button type="button" class="filter-btn" data-filter="flexbox">Flexbox</button>
-      <button type="button" class="filter-btn" data-filter="grid">CSS Grid</button>
-      <button type="button" class="filter-btn" data-filter="html">HTML5</button>
-      <button type="button" class="filter-btn" data-filter="javascript">JavaScript</button>
-    </div>
-
-    <div class="projects-container">
-  <!-- Project Card 1: CardFlow -->
-  <div class="project-card" data-category="grid html javascript">
-    <div>
-      <div class="project-tags">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript</span>
-      </div>
-      <img 
-        class="w-full max-w-full h-auto aspect-video object-cover block rounded-t-lg" 
-        style="width: 100%; max-width: 100%; height: auto; display: block;" 
-        src="cardflow.png" 
-        alt="CardFlow Responsive Card Layout preview" 
-        loading="lazy" 
-      />
-      <br>
-      <h3>CardFlow</h3>
-      <p>A modular, zero-dependency UI card library featuring dynamic category filtering, dark mode toggling, editorial split cards, and responsive pricing tiers.</p>
-    </div>
-    <div class="project-footer">
-      <div class="project-links">
-        <a href="https://bareera-dev.github.io/Card-Flow/" target="_blank" rel="noopener" class="btn-demo">
-          Live Demo <span>&#8599;</span>
-        </a>
-        <a href="https://github.com/bareera-dev/Card-Flow" target="_blank" rel="noopener" class="btn-github">
-          GitHub <span>&#8599;</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Project Card 2: DRIP. -->
-  <div class="project-card" data-category="grid html javascript">
-    <div>
-      <div class="project-tags">
-        <span>HTML5</span>
-        <span>CSS Grid</span>
-        <span>Responsive</span>
-      </div>
-      <img 
-        class="w-full max-w-full h-auto aspect-video object-cover block rounded-t-lg" 
-        style="width: 100%; max-width: 100%; height: auto; display: block;" 
-        src="drip.png" 
-        alt="DRIP Streetwear Storefront preview" 
-        loading="lazy" 
-      />
-      <br>
-      <h3>DRIP.</h3>
-      <p>A modern streetwear e-commerce storefront showcasing seasonal collections, category filters, featured drops, and interactive shopping bag previews.</p>
-    </div>
-    <div class="project-footer">
-      <div class="project-links">
-        <a href="https://bareera-dev.github.io/DRIP/" target="_blank" rel="noopener" class="btn-demo">
-          Live Demo <span>&#8599;</span>
-        </a>
-        <a href="https://github.com/bareera-dev/DRIP" target="_blank" rel="noopener" class="btn-github">
-          GitHub <span>&#8599;</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Project Card 3: Counter App -->
-  <div class="project-card" data-category="flexbox html javascript">
-    <div>
-      <div class="project-tags">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript</span>
-      </div>
-      <img 
-        class="w-full max-w-full h-auto aspect-video object-cover block rounded-t-lg" 
-        style="width: 100%; max-width: 100%; height: auto; display: block;" 
-        src="counter.png" 
-        alt="Modern Counter App preview" 
-        loading="lazy" 
-      />
-      <br>
-      <h3>TallyPro</h3>
-      <p>A clean, lightweight interactive counter built with vanilla JavaScript, semantic HTML5, and Flexbox featuring instant increment, decrement, and reset controls.</p>
-    </div>
-    <div class="project-footer">
-      <div class="project-links">
-        <a href="https://bareera-dev.github.io/Counter-app/" target="_blank" rel="noopener" class="btn-demo">
-          Live Demo <span>&#8599;</span>
-        </a>
-        <a href="https://github.com/bareera-dev/Counter-app" target="_blank" rel="noopener" class="btn-github">
-          GitHub <span>&#8599;</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Project Card 4: Roast & Craft -->
-  <div class="project-card" data-category="flexbox html javascript">
-    <div>
-      <div class="project-tags">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>Responsive</span>
-      </div>
-      <img 
-        class="w-full max-w-full h-auto aspect-video object-cover block rounded-t-lg" 
-        style="width: 100%; max-width: 100%; height: auto; display: block;" 
-        src="roast&craft.png" 
-        alt="Roast & Craft Cafe Website preview" 
-        loading="lazy" 
-      />
-      <br>
-      <h3>Roast &amp; Craft</h3>
-      <p>A responsive specialty coffee and bakery storefront featuring real-time menu filtering, a slide-out order bag with quantity steppers, and live total calculations.</p>
-    </div>
-    <div class="project-footer">
-      <div class="project-links">
-        <a href="https://bareera-dev.github.io/Roast-Craft/" target="_blank" rel="noopener" class="btn-demo">
-          Live Demo <span>&#8599;</span>
-        </a>
-        <a href="https://github.com/bareera-dev/Roast-Craft" target="_blank" rel="noopener" class="btn-github">
-          GitHub <span>&#8599;</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Project Card 5: Volt & Sound -->
-  <div class="project-card" data-category="flexbox html javascript">
-    <div>
-      <div class="project-tags">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript</span>
-      </div>
-      <img 
-        class="w-full max-w-full h-auto aspect-video object-cover block rounded-t-lg" 
-        style="width: 100%; max-width: 100%; height: auto; display: block;" 
-        src="volt&sounds.png" 
-        alt="Volt & Sound Tech Store preview" 
-        loading="lazy" 
-      />
-      <br>
-      <h3>Volt &amp; Sound</h3>
-      <p>A modern dark-themed audio and desk hardware store built with vanilla JavaScript, dynamic category filtering, and an interactive slide-out shopping cart.</p>
-    </div>
-    <div class="project-footer">
-      <div class="project-links">
-        <a href="https://bareera-dev.github.io/Volt-Sound/" target="_blank" rel="noopener" class="btn-demo">
-          Live Demo <span>&#8599;</span>
-        </a>
-        <a href="https://github.com/bareera-dev/Volt-Sound" target="_blank" rel="noopener" class="btn-github">
-          GitHub <span>&#8599;</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Project Card 6: Kinetic Labs -->
-  <div class="project-card" data-category="grid html javascript">
-    <div>
-      <div class="project-tags">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript</span>
-      </div>
-      <img 
-        class="w-full max-w-full h-auto aspect-video object-cover block rounded-t-lg" 
-        style="width: 100%; max-width: 100%; height: auto; display: block;" 
-        src="kineticlabs.png" 
-        alt="Kinetic Labs Athletic Club preview" 
-        loading="lazy" 
-      />
-      <br>
-      <h3>Kinetic Labs</h3>
-      <p>An athletic conditioning and performance club website featuring live studio telemetry, multi-day class and discipline filtering, and a slide-out pass booking wallet.</p>
-    </div>
-    <div class="project-footer">
-      <div class="project-links">
-        <a href="https://bareera-dev.github.io/Kinetic-Labs/" target="_blank" rel="noopener" class="btn-demo">
-          Live Demo <span>&#8599;</span>
-        </a>
-        <a href="https://github.com/bareera-dev/Kinetic-Labs" target="_blank" rel="noopener" class="btn-github">
-          GitHub <span>&#8599;</span>
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-
-    </div>
-  </div>
-</div>
-
-
-
-    </div>
-  </section>
+  
 
   <!-- Contact Section -->
   <section id="contact"  class="services-section">
     <div class="section-header">
-      <span class="section-tag">05. Contact</span>
+      <span class="section-tag">06. Contact</span>
       <h2 class="section-title">
         Let's work <span class="highlight">together.</span>
       </h2>
