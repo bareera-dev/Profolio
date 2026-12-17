@@ -11,7 +11,7 @@
 <br/><br/>
 
 <!-- Coding Workspace Banner Image -->
-<img src="https://unsplash.com" alt="Coding Workspace Banner" width="85%" style="border-radius: 12px;" />
+<img src="https://unsplash.com" alt="Coding Workspace Banner" width="85%" />
 
 </div>
 
