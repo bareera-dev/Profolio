@@ -45,7 +45,7 @@
 
   <!-- Hero Section -->
 
-      <section class="hero-about">
+      <section id="info" class="hero-about">
   <div class="hero-about-container">
     
     <!-- Left Column: Portrait Frame & Status Badge -->
@@ -66,8 +66,8 @@
     <div class="content-column">
       <div class="role-pills">
         <span>Front-End Developer</span>
-        <span class="divider">•</span>
-        <span>E-Commerce Developer</span>
+        <!-- <span class="divider">•</span>
+        <span>E-Commerce Developer</span> -->
       </div>
 
       <h1>
@@ -106,10 +106,6 @@
           <span class="stack-label">Architecture</span>
           <span class="stack-value">Responsive &amp; Scalable</span>
         </div>
-        <div class="stack-item">
-          <span class="stack-label">Location</span>
-          <span class="stack-value">Karachi, PK</span>
-        </div>
       </div>
     </div>
 
@@ -118,179 +114,228 @@
 
 
   <!-- Services Section -->
-  <section id="services" class="services-section">
-    <div class="section-header">
-      <span class="section-tag">01. Services</span>
-      <h2 class="section-title">
-        What I can build for <span class="highlight">you.</span>
+  <section id="services" class="tab-services">
+  <div class="tab-container">
+    
+    <!-- Header -->
+    <center>
+      <header class="tab-header">
+      <span class="tab-eyebrow">01. Services</span>
+      <h2 class="tab-title">
+        How I can help you <span class="tab-highlight">build.</span>
       </h2>
-      <p class="section-subtitle">
-        Pick what fits your project. We agree the scope and deliverables before any work starts.
+      <p class="tab-subtitle">
+        Choose the option that matches your needs. We lock in the scope and deliverables before a single line of code is written.
       </p>
-    </div>
+    </header>
+    </center>
 
-    <div class="services-grid">
+    <!-- Interactive Layout -->
+    <div class="tab-workspace">
+      
+      <!-- Left Navigation Menu -->
+      <nav class="tab-nav" aria-label="Service Categories">
+        <button class="tab-btn active" data-target="service-1">
+          <span class="tab-btn-num">01</span>
+          <div class="tab-btn-info">
+            <span class="tab-btn-title">Frontend Development</span>
+            <span class="tab-btn-tag tag-accent">Core Service</span>
+          </div>
+          <span class="tab-arrow">→</span>
+        </button>
 
-      <!-- Card 1 -->
-      <article class="service-card">
-        <div class="card-top">
-          <div class="icon-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="3" y="4" width="18" height="12" rx="2" />
-              <path d="M8 20h8M12 16v4" stroke-linecap="round" />
-            </svg>
+        <button class="tab-btn" data-target="service-2">
+          <span class="tab-btn-num">02</span>
+          <div class="tab-btn-info">
+            <span class="tab-btn-title">E-Commerce Development</span>
+            <span class="tab-btn-tag tag-accent">Core Service</span>
+          </div>
+          <span class="tab-arrow">→</span>
+        </button>
+
+        <button class="tab-btn" data-target="service-3">
+          <span class="tab-btn-num">03</span>
+          <div class="tab-btn-info">
+            <span class="tab-btn-title">AI-Powered Web Apps</span>
+            <span class="tab-btn-tag tag-accent">Growing Area</span>
+          </div>
+          <span class="tab-arrow">→</span>
+        </button>
+
+        <button class="tab-btn" data-target="service-4">
+          <span class="tab-btn-num">04</span>
+          <div class="tab-btn-info">
+            <span class="tab-btn-title">Optimization & Maintenance</span>
+            <span class="tab-btn-tag tag-accent">By Agreement</span>
+          </div>
+          <span class="tab-arrow">→</span>
+        </button>
+      </nav>
+
+      <!-- Right Content Panels -->
+      <div class="tab-panels">
+        
+        <!-- Panel 1 -->
+        <article id="service-1" class="tab-panel active">
+          <div class="panel-top">
+            <div class="panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="12" rx="2" />
+                <path d="M8 20h8M12 16v4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="panel-pill pill-accent">Core Service</span>
           </div>
 
-          <h3 class="card-title">Frontend Development</h3>
-          <p class="card-desc">
-            Responsive websites and landing pages built with HTML, CSS, JavaScript and React.
+          <h3 class="panel-title">Frontend Development</h3>
+          <p class="panel-desc">
+            Modern, fast-loading websites and landing pages crafted with HTML, CSS, JavaScript, and React.
           </p>
 
-          <div class="info-box">
-            <div class="info-group">
-              <span class="info-label">Good For</span>
-              <p class="info-text">A design or idea that needs to become a working site that is easy to use on any screen.</p>
+          <div class="panel-boxes">
+            <div class="panel-box">
+              <span class="box-label">Good For</span>
+              <p class="box-text">Turning your mockup or concept into a live, intuitive site that works smoothly everywhere.</p>
             </div>
-            <div class="info-group">
-              <span class="info-label">What You Get</span>
-              <p class="info-text">A clean responsive site, checked on phone, tablet and desktop.</p>
+            <div class="panel-box">
+              <span class="box-label">What You Get</span>
+              <p class="box-text">A polished, mobile-ready website tested across phones, tablets, and desktops.</p>
             </div>
           </div>
 
-          <ul class="feature-list">
-            <li>Business websites and landing pages</li>
-            <li>Mobile, tablet and desktop layouts</li>
-            <li>Reusable components and smooth interactions</li>
-            <li>Semantic, accessible markup</li>
-          </ul>
-        </div>
+          <div class="panel-features">
+            <span class="features-heading">What's Included</span>
+            <ul class="features-grid">
+              <li>Company websites and high-converting landing pages</li>
+              <li>Seamless layouts for mobile, tablet, and desktop</li>
+              <li>Modular components and fluid UI interactions</li>
+              <li>Clean, semantic, and accessible code</li>
+            </ul>
+          </div>
+        </article>
 
-        <div class="card-footer">
-          <span class="service-tag">Core Service</span>
-        </div>
-      </article>
+        <!-- Panel 2 -->
+        <article id="service-2" class="tab-panel">
+          <div class="panel-top">
+            <div class="panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="9" cy="20" r="1.5" />
+                <circle cx="18" cy="20" r="1.5" />
+                <path d="M2.5 3.5h2.5l2.2 11h11.3l2-8H6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <span class="panel-pill pill-accent">Core Service</span>
+          </div>
 
-      <!-- Card 2 -->
+          <h3 class="panel-title">E-Commerce Development</h3>
+          <p class="panel-desc">
+            High-converting online stores engineered for speed on Shopify, WooCommerce, or custom setups.
+          </p>
 
-      <article class="service-card">
-  <div class="card-top">
-    <div class="icon-box">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-        <circle cx="9" cy="20" r="1.5" />
-        <circle cx="18" cy="20" r="1.5" />
-        <path d="M2.5 3.5h2.5l2.2 11h11.3l2-8H6" stroke-linecap="round" stroke-linejoin="round" />
-      </svg>
-    </div>
+          <div class="panel-boxes">
+            <div class="panel-box">
+              <span class="box-label">Good For</span>
+              <p class="box-text">Businesses launching a new online shop or revamping an existing store to drive more sales.</p>
+            </div>
+            <div class="panel-box">
+              <span class="box-label">What You Get</span>
+              <p class="box-text">A launch-ready store with smooth, secure checkout verified on both mobile and desktop.</p>
+            </div>
+          </div>
 
-    <h3 class="card-title">E-Commerce Development</h3>
-    <p class="card-desc">
-      Fast, conversion-focused online stores built with Shopify, WooCommerce, or custom storefronts.
-    </p>
+          <div class="panel-features">
+            <span class="features-heading">What's Included</span>
+            <ul class="features-grid">
+              <li>Tailored product pages and checkout flows</li>
+              <li>Payment gateway and shipping integration</li>
+              <li>Product catalog, order, and promo tools</li>
+              <li>Fast mobile load times and SEO fundamentals</li>
+            </ul>
+          </div>
+        </article>
 
-    <div class="info-box">
-      <div class="info-group">
-        <span class="info-label">Good For</span>
-        <p class="info-text">Brands and sellers launching a new store or upgrading an existing one to boost sales.</p>
+        <!-- Panel 3 -->
+        <article id="service-3" class="tab-panel">
+          <div class="panel-top">
+            <div class="panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
+              </svg>
+            </div>
+            <span class="panel-pill pill-accent">Growing Area</span>
+          </div>
+
+          <h3 class="panel-title">AI-Powered Web Applications</h3>
+          <p class="panel-desc">
+            Practical web apps and MVPs that integrate AI where it solves a real problem.
+          </p>
+
+          <div class="panel-boxes">
+            <div class="panel-box">
+              <span class="box-label">Good For</span>
+              <p class="box-text">Testing an AI concept quickly before investing in a full-scale product.</p>
+            </div>
+            <div class="panel-box">
+              <span class="box-label">What You Get</span>
+              <p class="box-text">A functional prototype built to agreed specs, along with honest notes on its strengths and limits.</p>
+            </div>
+          </div>
+
+          <div class="panel-features">
+            <span class="features-heading">What's Included</span>
+            <ul class="features-grid">
+              <li>AI feature validation and rapid prototypes</li>
+              <li>Automated agentic workflows</li>
+              <li>Structured planning and quick iterations</li>
+              <li>Upfront scope and feasibility review</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Panel 4 -->
+        <article id="service-4" class="tab-panel">
+          <div class="panel-top">
+            <div class="panel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 13l3-3m-6.343 5.657a8 8 0 1111.314 0" />
+              </svg>
+            </div>
+            <span class="panel-pill pill-accent">By Agreement</span>
+          </div>
+
+          <h3 class="panel-title">Website Optimization & Maintenance</h3>
+          <p class="panel-desc">
+            Targeted upgrades, speed boosts, and reliable fixes for your existing website or web app.
+          </p>
+
+          <div class="panel-boxes">
+            <div class="panel-box">
+              <span class="box-label">Good For</span>
+              <p class="box-text">Sluggish load times, broken mobile layouts, or nagging updates that keep sitting on your to-do list.</p>
+            </div>
+            <div class="panel-box">
+              <span class="box-label">What You Get</span>
+              <p class="box-text">An initial audit followed by the agreed updates, with optional ongoing care arranged upfront.</p>
+            </div>
+          </div>
+
+          <div class="panel-features">
+            <span class="features-heading">What's Included</span>
+            <ul class="features-grid">
+              <li>Cross-device layout repairs</li>
+              <li>Frontend speed and performance tuning</li>
+              <li>Bug squashing and content updates</li>
+              <li>Deployment and hosting assistance</li>
+            </ul>
+          </div>
+        </article>
+
       </div>
-      <div class="info-group">
-        <span class="info-label">What You Get</span>
-        <p class="info-text">A ready-to-sell online shop with secure checkout, tested across mobile and desktop.</p>
-      </div>
     </div>
-
-    <ul class="feature-list">
-      <li>Custom product pages and cart flows</li>
-      <li>Payment gateway and shipping setup</li>
-      <li>Inventory, order, and discount management</li>
-      <li>Mobile-first speed and SEO optimization</li>
-    </ul>
   </div>
-
-  <div class="card-footer">
-    <span class="service-tag">Core Service</span>
-  </div>
-</article>
+</section>
 
 
-      <!-- Card 3 -->
-      <article class="service-card">
-        <div class="card-top">
-          <div class="icon-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
-            </svg>
-          </div>
-
-          <h3 class="card-title">AI Powered Web Applications</h3>
-          <p class="card-desc">
-            Small web apps and prototypes that use AI where it is genuinely useful.
-          </p>
-
-          <div class="info-box">
-            <div class="info-group">
-              <span class="info-label">Good For</span>
-              <p class="info-text">Trying out an AI idea before committing to a bigger build.</p>
-            </div>
-            <div class="info-group">
-              <span class="info-label">What You Get</span>
-              <p class="info-text">A working prototype once the scope is agreed, with clear notes on what it can and cannot do.</p>
-            </div>
-          </div>
-
-          <ul class="feature-list">
-            <li>AI feature ideas and prototypes</li>
-            <li>Agentic workflow experiments</li>
-            <li>Planning and iteration</li>
-            <li>Scope and feasibility talk first</li>
-          </ul>
-        </div>
-
-        <div class="card-footer">
-          <span class="service-tag">Growing Area</span>
-        </div>
-      </article>
-
-      <!-- Card 4 -->
-      <article class="service-card">
-        <div class="card-top">
-          <div class="icon-box">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 13l3-3m-6.343 5.657a8 8 0 1111.314 0" />
-            </svg>
-          </div>
-
-          <h3 class="card-title">Website Optimization and Maintenance</h3>
-          <p class="card-desc">
-            Fixes and improvements for a website or web app you already have.
-          </p>
-
-          <div class="info-box">
-            <div class="info-group">
-              <span class="info-label">Good For</span>
-              <p class="info-text">Slow pages, layouts that break on some devices, or small fixes that keep getting delayed.</p>
-            </div>
-            <div class="info-group">
-              <span class="info-label">What You Get</span>
-              <p class="info-text">A quick review, then the agreed fixes. Any ongoing support is agreed in advance.</p>
-            </div>
-          </div>
-
-          <ul class="feature-list">
-          <ul class="feature-list">
-            <li>Responsive layout fixes</li>
-            <li>Frontend performance cleanup</li>
-            <li>Bug fixes and content updates</li>
-            <li>Deployment and hosting help</li>
-          </ul>
-        </div>
-
-        <div class="card-footer">
-          <span class="service-tag">By Agreement</span>
-        </div>
-      </article>
-
-    </div>
-  </section>
 
   <!-- About Section -->
 
@@ -561,55 +606,53 @@
 
 
   <div class="process-container">
-    
-    <!-- Centered Header -->
-    <div class="process-header">
-      <span class="process-eyebrow">MY WORKFLOW</span>
-      <h2>How I handle a <span class="process-gradient">project.</span></h2>
-      <p>I start by understanding what the project needs, then plan, build and test it.</p>
-    </div>
 
-    <!-- 4-Column Connected Process Cards -->
-    <div class="process-grid">
-      <div class="process-card">
-        <div class="step-top">
-          <span class="step-pill">STEP 01</span>
-          <span class="step-line"></span>
-        </div>
-        <h3>Understand the goal</h3>
-        <p>Who it is for, what it should do and what problem it solves.</p>
-      </div>
-
-      <div class="process-card">
-        <div class="step-top">
-          <span class="step-pill">STEP 02</span>
-          <span class="step-line"></span>
-        </div>
-        <h3>Plan the layout and flow</h3>
-        <p>Decide how pages and features connect so the main actions are easy to find on every screen.</p>
-      </div>
-
-      <div class="process-card">
-        <div class="step-top">
-          <span class="step-pill">STEP 03</span>
-          <span class="step-line"></span>
-        </div>
-        <h3>Build and test</h3>
-        <p>Build the agreed features and test them on different screen sizes.</p>
-      </div>
-
-      <div class="process-card">
-        <div class="step-top">
-          <span class="step-pill">STEP 04</span>
-        </div>
-        <h3>Review and refine</h3>
-        <p>Go through feedback, fix issues and polish the result.</p>
-      </div>
-    </div>
-
+  <!-- Centered Header -->
+  <div class="process-header">
+    <span class="process-eyebrow">MY PROCESS</span>
+    <h2>How I bring a project to <span class="process-gradient">life.</span></h2>
+    <p>Every build begins with defining your core requirements, followed by structured planning, development, and testing.</p>
   </div>
 
+  <!-- 4-Column Connected Process Cards -->
+  <div class="process-grid">
+    <div class="process-card">
+      <div class="step-top">
+        <span class="step-pill">STEP 01</span>
+        <span class="step-line"></span>
+      </div>
+      <h3>Define the objective</h3>
+      <p>Clarify the target audience, core functionality, and the exact problem we are solving.</p>
+    </div>
 
+    <div class="process-card">
+      <div class="step-top">
+        <span class="step-pill">STEP 02</span>
+        <span class="step-line"></span>
+      </div>
+      <h3>Map the structure and flow</h3>
+      <p>Organize how pages and features link together so key actions stay effortless across all devices.</p>
+    </div>
+
+    <div class="process-card">
+      <div class="step-top">
+        <span class="step-pill">STEP 03</span>
+        <span class="step-line"></span>
+      </div>
+      <h3>Develop and verify</h3>
+      <p>Code the scoped features and thoroughly test responsiveness across multiple screen sizes.</p>
+    </div>
+
+    <div class="process-card">
+      <div class="step-top">
+        <span class="step-pill">STEP 04</span>
+      </div>
+      <h3>Iterate and polish</h3>
+      <p>Incorporate your feedback, resolve any bugs, and fine-tune the final product.</p>
+    </div>
+  </div>
+
+</div>
   </section>
 
   <!-- Skills Section -->
